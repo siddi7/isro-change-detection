@@ -1,0 +1,106 @@
+# Default state for all rules
+default: true
+
+# Line length
+line-length: false  # Handled by mdformat with black
+
+# File should end with a single newline character
+MD047: false  # Handled by pre-commit hooks
+
+# Unordered list indentation
+MD007:
+  indent: 2
+  start_indented: false
+  start_indent: 1
+
+# Unordered list style
+MD004:
+  style: dash
+
+# Inline HTML
+MD033: false  # Allow inline HTML for specific cases
+
+# Multiple headers with the same content
+MD024:
+  siblings_only: true
+
+# Multiple top-level headers in the same document
+MD025: false
+
+# Trailing spaces
+MD009: false  # Handled by pre-commit hooks
+
+# Multiple consecutive blank lines
+MD012: false  # Handled by pre-commit hooks
+
+# Trailing spaces in code blocks
+MD009:
+  code_blocks: false
+
+# First line in file should be a top level header
+MD041: false
+
+# First line should be a top level header
+MD002: false
+
+# Multiple top level headers in the same document
+MD025: false
+
+# Bare URLs
+MD034: false
+
+# Code block style
+MD046:
+  style: fenced
+
+# Line break after list
+MD032: false
+
+# List items should be surrounded by blank lines
+MD031: false
+
+# Emphasis used instead of a heading
+MD036: false
+
+# Unordered list prefix
+MD004: false  # Let mdformat handle this
+
+# List items should be surrounded by blank lines
+MD032: false
+
+# Multiple consecutive blank lines
+MD012: false
+
+# First line in file should be a top level header
+MD041: false
+
+# First line should be a top level header
+MD002: false
+
+# Multiple top level headers in the same document
+MD025: false
+
+# Bare URLs
+MD034: false
+
+# Code block style
+MD046:
+  style: fenced
+
+# Line break after list
+MD032: false
+
+# List items should be surrounded by blank lines
+MD031: false
+
+# Emphasis used instead of a heading
+MD036: false
+
+# Unordered list prefix
+MD004: false  # Let mdformat handle this
+
+# List items should be surrounded by blank lines
+MD032: false
+
+# Multiple consecutive blank lines
+MD012: false
